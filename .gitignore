@@ -1,0 +1,6 @@
+node_modules
+dist
+capturas
+__pycache__
+.DS_Store
+registro.txt
